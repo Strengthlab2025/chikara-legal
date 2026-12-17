@@ -146,6 +146,9 @@ l'athlète.
   notes (« PROTRACTION », « TRAJECTOIRE »).
 - Consignes à l'impératif : « Filme-toi de profil », « Serre les fessiers ».
 - Dernière slide : le mot-clé à commenter.
+- Matériel homologué (genouillères, ceintures…) : dire quelles listes
+  comptent (« homologuées FinalRep et IPF ») et s'arrêter là. Pas de liste de
+  marques : les gens vérifient eux-mêmes.
 
 ### Description TikTok, YouTube
 
@@ -246,3 +249,4 @@ ici, et on applique la règle à tous les textes suivants.
 | Date | Format | Avant | Après (version d'Enzo) | Règle à retenir |
 |---|---|---|---|---|
 | 16/12/2026 | Newsletter | « Bonjour [Prénom], C'est un plaisir de t'accueillir ici. […] Bien cordialement » (séquence de juin) | « Salut {{ contact.PRENOM }}, Cette semaine, un truc que tu peux appliquer direct à la salle. […] Bon entraînement, Enzo » | Jamais de formules de courrier. On commence par « Salut » et on va droit au sujet. |
+| 16/12/2026 | Carrousel (règlement FinalRep 2027, slide 4) | « Genouillères homologuées FinalRep ou IPF » + « Marques sur la liste IPF : SBD, A7, Strength Shop, Titan… Vérifie ton modèle sur la liste 2027. » | « Genouillères homologuées FinalRep et IPF », sans liste de marques | Pour le matériel, nommer les listes d'homologation (FinalRep et IPF), pas les marques. « Les gens se débrouilleront. » |
