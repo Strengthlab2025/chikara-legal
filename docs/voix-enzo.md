@@ -246,3 +246,4 @@ ici, et on applique la règle à tous les textes suivants.
 | Date | Format | Avant | Après (version d'Enzo) | Règle à retenir |
 |---|---|---|---|---|
 | 16/12/2026 | Newsletter | « Bonjour [Prénom], C'est un plaisir de t'accueillir ici. […] Bien cordialement » (séquence de juin) | « Salut {{ contact.PRENOM }}, Cette semaine, un truc que tu peux appliquer direct à la salle. […] Bon entraînement, Enzo » | Jamais de formules de courrier. On commence par « Salut » et on va droit au sujet. |
+| 16-20/12/2026 | Carrousel (règlement FinalRep 2027, slide 4) | Enzo a d'abord demandé « Genouillères homologuées FinalRep et IPF » sans liste de marques | Il a finalement gardé la version validée le 17/12 : « FinalRep ou IPF » + « Coudières homologuées FinalRep (liste 2026) : MPDS, King of Weighted, Altius, Strength Shop » | Pas de règle générale. Quand deux versions se contredisent, demander à Enzo laquelle il garde avant de modifier un post déjà programmé. |
